@@ -1,0 +1,23 @@
+# Claude
+.claude/
+CLAUDE.md
+
+# Gradio cache
+.gradio/
+
+# Model weights (large binary)
+whisper-shemo-v3/best/ser_head.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

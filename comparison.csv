@@ -1,0 +1,7 @@
+Yaklaşım,Split,Augmentation,Accuracy,Macro-F1
+"SVM + akustik özellikler (Nezami et al., 2019)",Stratified,Yok,58.2%,—
+"MFCC + Stacked LSTM (Nasersharif, 2022)",Stratified,Yok,~78.3% WA,65.2% UA
+CNN + Gamma classifier ECOC (2023),Stratified,Yok,~75%,—
+Wav2Vec2/HuBERT (2024),80/20 Stratified,Yok,~83%,—
+Whisper-small + AP + Class Weights (önceki sürüm),70/15/15 Stratified,SpecAug,85.1%,76.9%
+Whisper-small + AP + Audio Aug + Class Weights (bu çalışma),80/20 Stratified,Audio Aug + SpecAug,84.2%,79.4%
